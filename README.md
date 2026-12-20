@@ -1,7 +1,5 @@
 
 
-
-
 # Chat App 
  
 
